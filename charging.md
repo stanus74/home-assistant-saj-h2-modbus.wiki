@@ -13,6 +13,7 @@ The SAJ H2 integration offers two main charging modes:
 | **Time-of-Use** | Time-based charging control | Night charging with cheap electricity |
 | **Passive Mode** | Direct power specification | Dynamic PV surplus control |
 
+
 ---
 
 ## ⚡ Time-of-Use Mode (Self-Consumption)

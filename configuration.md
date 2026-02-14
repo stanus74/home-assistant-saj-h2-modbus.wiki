@@ -12,10 +12,10 @@ When adding the integration for the first time, you must fill in the following r
 
 | Parameter | Description | Default | Required |
 |-----------|-------------|---------|----------|
-| **Name** | Display name in Home Assistant | SAJ | No |
+| **Name** | Display name in Home Assistant | SAJ | Yes |
 | **IP Address** | IP address of the inverter | - | Yes |
-| **Port** | Modbus TCP port | 502 | Yes |
-| **Scan Interval** | Default update interval (seconds) | 60 | Yes |
+| **Port** | Modbus TCP default port | 502 | Yes |
+| **Scan Interval** | minimum 60 seconds | 60 | Yes |
 
 ### Finding the IP Address
 
