@@ -11,9 +11,6 @@
 - [FAQ](faq)
 - [Troubleshooting](troubleshooting)
 
-## 🔧 Advanced
-- [Alternative Solutions](alternatives)
-
 ---
 
 ## 🌍 Languages
